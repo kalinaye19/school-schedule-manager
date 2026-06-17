@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">School Schedule Manager</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <!-- -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="welcome">Welcome</string>
+    <string name="have_a_productive_day">Have a productive day!</string>
+    <string name="classes">Classes</string>
+    <string name="assignment">Assignment</string>
+    <string name="exam_upcoming">Exam\nUpcoming</string>
+    <string name="today_classes">Today\'s Classes</string>
+    <string name="upcoming_assignments">Upcoming Assignments</string>
+    <string name="upcoming_exams">Upcoming Exams</string>
+    <string name="view_all">View all</string>
+    <string name="profile_content_description">Profile</string>
+    <string name="notifications_content_description">Notifications</string>
+
+    <string name="clear_all_title">Clear History</string>
+    <string name="clear_all_message">Are you sure you want to delete all notifications? This cannot be undone.</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_notifications">No Notifications Yet</string>
+    <string name="no_notifications_desc">Your notification history is empty.</string>
+    <string name="notification_history">Notification History</string>
+    <string name="clear_all">Clear All</string>
+    <string name="back_content_description">Back</string>
+
+    <string name="add_schedule">Add Schedule</string>
+    <string name="edit_schedule">Edit Schedule</string>
+    <string name="course_name_hint">Course Name</string>
+    <string name="course_code_hint">Course Code</string>
+    <string name="lecturer_name_hint">Lecturer Name</string>
+    <string name="location_hint">Classroom Location</string>
+    <string name="select_days">Select Days</string>
+    <string name="set_times">Set Times</string>
+    <string name="color">Color</string>
+    <string name="save_schedule">Save Schedule</string>
+    <string name="blue_color">Blue Color</string>
+    <string name="green_color">Green Color</string>
+    <string name="orange_color">Orange Color</string>
+    <string name="red_color">Red Color</string>
+    <string name="purple_color">Purple Color</string>
+    <string name="fill_required_fields">Please fill required fields</string>
+    <string name="select_at_least_one_day">Please enter course and select at least one day</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_materials"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Materials" />
+
+    <item
+        android:id="@+id/nav_schedule"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Schedule" />
+
+    <item
+        android:id="@+id/nav_assignments"
+        android:icon="@android:drawable/ic_menu_edit"
+        android:title="Tasks" />
+
+    <item
+        android:id="@+id/nav_exams"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Exams" />
+
+</menu>

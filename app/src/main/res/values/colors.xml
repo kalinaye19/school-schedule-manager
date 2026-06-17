@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_purple">#512DA8</color>
+    <color name="primary_purple_light">#8559DA</color>
+    <color name="primary_purple_dark">#311B92</color>
+
+    <color name="bg_light_grey">#F5F6FA</color>
+    <color name="text_dark">#2C2C2C</color>
+    <color name="text_grey">#8A8A8A</color>
+
+    <color name="status_high_red">#FF4B4B</color>
+    <color name="status_med_yellow">#FFB020</color>
+    <color name="status_low_green">#00E676</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Semantic colors that will point to different hex values in themes -->
+    <color name="background_light">#F5F6FA</color>
+    <color name="background_dark">#121212</color>
+
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <color name="text_primary_light">#2C2C2C</color>
+    <color name="text_primary_dark">#E1E1E1</color>
+
+    <color name="text_secondary_light">#8A8A8A</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+</resources>
